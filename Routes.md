@@ -16,7 +16,7 @@
 + `DELETE /api/session` - log out
 
 ### `tasks`
-+ `GET /api/chirps/:id/users` - returns all available users for a certain task
++ `GET /api/tasks/:id/users` - returns all available users for a certain task
 + `POST /api/tasks` sign up to be a tasker - adds user to available taskers array for task
 + `PATCH /api/tasks` edit what tasks you are available for
 
