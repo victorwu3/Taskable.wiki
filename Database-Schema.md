@@ -28,6 +28,8 @@
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `subject_id`         | integer   | not null, indexed, foreign key |  
 | `num_completed`      | integer   | not null                       |
+| `level`              | integer   | not null                       |  
+| `rate`               | integer   | not null                       |  
 | `description`        | text      | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
@@ -69,22 +71,6 @@
 + `date` references date of job
 + `time_period` references morning, afternoon, evening
 + index on `[:user_id]`
-
-
-
-## `rates`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key |
-| `subject_id`      | integer   | not null, indexed, foreign key |  
-| `rate`            | integer   | not null                       |  
-| `level`           | integer   | not null                       |  
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ `user_id` references `users`
-+ `level` references rate multiplier based on level of education
 
 
 ## `reviews`
