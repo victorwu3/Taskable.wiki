@@ -1,7 +1,5 @@
 # MVP List
 
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
-
 Taskable, a TaskRabbit clone, is an online marketplace that allows users to hire local freelance labor for everyday tasks, anything from furniture installation to moving and delivery.
 
 ### 1. New account creation, login, and guest/demo login
