@@ -6,4 +6,4 @@ Welcome to the Taskable wiki!
 + [Component Hierarchy](component-hierarchy)
 + [Sample State](sample-state)
 + [Routes](routes)
-+ [Schema](schema)
++ [Schema](database-schema)
