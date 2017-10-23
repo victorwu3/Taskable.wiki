@@ -15,7 +15,8 @@
         },
         tasks_completed: {
           1: 12,
-        }
+        },
+        description: 'I am great for this job I have a lot of experience building furniture!'
       },
       2: {
         id: 2,
@@ -28,7 +29,8 @@
         },
         tasks_completed: {
           1: 12,
-        }
+        },
+        description: 'I am great for this job I have a lot of experience building furniture!'
       },
       3: {
         id: 3,
@@ -41,7 +43,8 @@
         },
         tasks_completed: {
           1: 12,
-        }
+        },
+        description: 'I am great for this job I have a lot of experience building furniture!'
       },
       4: {
         id: 4,
@@ -54,7 +57,8 @@
         },
         tasks_completed: {
           1: 12,
-        }
+        },
+        description: 'I am great for this job I have a lot of experience building furniture!'
       },
       5: {
         id: 5,
@@ -67,7 +71,8 @@
         },
         tasks_completed: {
           1: 12,
-        }
+        },
+        description: 'I am great for this job I have a lot of experience building furniture!'
       },
     }
 
