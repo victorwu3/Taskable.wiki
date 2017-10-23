@@ -4,20 +4,17 @@
 
 ---
 
-## Dashboard / Profile
-![dashboard](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_dashboard_page.png)
+## Homepage + Sign up
+![dashboard](https://github.com/victorwu3/Taskable/blob/master/wireframe/homepage:signup.png)
 
 ---
 
-## Chirp Show
-![chirp-show](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_show_chirp_page.png)
+## Login and Task Form
+![chirp-show](https://github.com/victorwu3/Taskable/blob/master/wireframe/login:taskform.png)
 
 ---
 
-## Chirp Form
-![chirp-form](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_chirp_form_page.png)
+## Task Show
+![chirp-form](https://github.com/victorwu3/Taskable/blob/master/wireframe/taskshow.png)
 
 ---
-
-## User Search
-![user-search](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_user_search.png)
