@@ -3,7 +3,7 @@
 ```js
 {
   entities: {
-    taskers: {
+    tutors: {
       1: {
         id: 1,
         name: Victor,
@@ -76,9 +76,9 @@
       },
     }
 
-    task: {
+    subject: {
       1: {
-        task_id: 1,
+        subject_id: 1,
         title: furniture Assembly,
     },
 
