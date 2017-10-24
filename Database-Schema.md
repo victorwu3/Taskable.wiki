@@ -60,7 +60,8 @@
 | `date`            | date      | not null                       |  
 | `time_period`     | integer   | not null                       |  
 | `rate`            | integer   | not null                       |  
-| `completed`       | boolean   | not null                       |  
+| `completed`       | boolean   | not null                       |
+| `description`     | text      | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
