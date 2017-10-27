@@ -47,7 +47,8 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ `time_avl` references day of the week + time period (1 = monday morning, 2 = monday afternoon, 3 = monday evening, 21 = sunday evening)
++ `time_avl` references day of the week + time period multiplied together. sunday =0, monday = 1 etc...
+morning=1, afternoon=2, evening =3
 
 
 ## `hired tutors`
