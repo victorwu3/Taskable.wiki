@@ -42,3 +42,9 @@ Taskable, a TaskRabbit clone, is an online marketplace that allows users to hire
   + Adequate styling
   + Smooth, bug-free navigation
   + Adequate and appropriate seeds to demonstrate the feature
+
+### Bonus 3. Facebook and google sign-in
+  + add social sign-in buttons
+  + Adequate styling
+  + Smooth, bug-free navigation
+  + Adequate and appropriate seeds to demonstrate the feature
