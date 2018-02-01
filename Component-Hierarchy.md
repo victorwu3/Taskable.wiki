@@ -14,13 +14,13 @@
     + `SessionButtonsContainer` + `SessionButtons`
       + State: `session`
 
-## UsersforTasks
-+ `TaskerIndexContainer` + `TaskerIndex`
+## TutorsforHire
++ `TutorIndexContainer` + `TutorIndex`
   + Route: `/#/dashboard`
-  + State: `taskers`, `user`
+  + State: `tutors`, `user`
   + Components:
-      + `TaskerIndexItem`
-        + State: `tasker[:id]`
+      + `TutorIndexItem`
+        + State: `tutor[:id]`
 
 + `ProfileItemContainer` + `ProfileItem`
   + Route: `/#/users/:userId`
@@ -29,13 +29,13 @@
     + `ProfileItem`
       + State: `users[:id]`, `ui`
 
-+ `TaskShowContainer` + `TaskShow`
-  + Route: `/#/tasks/:id`
-  + State: `tasks[:id]`, `usersfortasks[:id]`, `ui`
++ `TutorShowContainer` + `TutorShow`
+  + Route: `/#/tutorsforhire/:id`
+  + State: `tutors[:id]`, `tutorsforhire[:id]`, `ui`
 
-+ `TaskFormContainer` + `TaskForm`
-  + Route: `/#/tasks/:id/users`
-  + State:`errors.taskForm`
++ `TutorFormContainer` + `TutorForm`
+  + Route: `/#/tutors/:id/users`
+  + State:`errors.tutorForm`
 
 ## Session
 + `SessionFormContainer` + `SessionForm`
